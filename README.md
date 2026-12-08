@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management REST API
 
 A backend REST API for managing student records built with **Node.js**, **Express.js**, and **MySQL** (`mysql2`).
@@ -129,3 +130,6 @@ npm test
 3. Ensure your server is running (`npm start`) and MySQL is active.
 4. Run request **1. Health & Database Connectivity** (`GET http://localhost:5000/api/health`) to confirm `"connected": true`.
 5. Run requests **2** through **8** in order (request **2** automatically saves `studentId` for the retrieve, update, and delete requests).
+=======
+"# -Student_Management_REST_API" 
+>>>>>>> 3ede8cc5d366fa685952c1b60357f03e5cd694dc
